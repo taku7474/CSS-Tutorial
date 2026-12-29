@@ -1,7 +1,7 @@
 ## ボックスモデルとは？
 ボックスモデルはブロックボックスに適用され、ボックスサイズをどのように設定するかを定義します。「07 余白を学ぼう」で、`width`や`height`プロパティで要素自身の幅や高さを変更しました。さらに`padding`や`border`プロパティを追加することで、ボックスサイズは「要素＋`padding`エリア＋`border`エリア」となりました。これは、標準ボックスモデル「**content-box**」での振舞いになります。
 
-![image](https://github.com/user-attachments/assets/c5f7bf28-d96c-4ba2-bf97-852b8511f87f)
+![image](https://github.com/user-attachments/assets/c5f7bf28-d96c-4ba2-bf97-852b851z1f87f)
 
 例えば、ボックスサイズ240px×36pxの範囲内で`border`を1pxとして「要素＋`padding`エリア＋`border`エリア」を収めたい場合は、要素のサイズを238px×34pxと算出して宣言する必要があります。毎回これをやるのは大変ですよね？  
 そこで、代替ボックスモデルとして「**border-box**」があります。これは、`width`や`height`プロパティでボックスサイズ（`border`エリアまでのサイズ）を指定します。上記の例では、`width`と`height`プロパティで240px×36pxと指定し、必要なサイズの`border`プロパティを指定すれば、要素自身のサイズが自動算出されます。
